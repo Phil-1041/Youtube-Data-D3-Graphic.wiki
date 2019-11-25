@@ -13,6 +13,7 @@ Areas of Comparison:
 etc.
 
 **Functionality & MVP**
+
 With the US-CANADA Comparison D3 graphic, users will be able to see a clear visualization of how the US and Canada differ in: happiness, taxes, gun violence, political views, etc.
 Users can interact with the graphic, clicking on objects to expand and see more detailed information.
 
@@ -22,11 +23,14 @@ Users can interact with the graphic, clicking on objects to expand and see more 
 * Objects zoom in/transition and present more detailed comparison data
 
 **Wireframes**
+
 [will be made after data collection]
 
 **Architecture and Technologies**
+
 D3 Javascript Library
 (Other graphic libraries as required)
 
 **Implementation Timeline**
+
 **Day1**
