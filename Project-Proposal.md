@@ -33,7 +33,7 @@ D3 Javascript Library
 
 **Implementation Timeline**
 
-**Day1**
+**Day 1**
 Data collection. 
 Looking up psychological model of happiness for Happiness statistic (include life expectancy, healthcare quality)
 Looking up social norm differences
