@@ -41,18 +41,18 @@ Looking taxation data
 Violence data, especially gun violence
 Political differences data
 
-**Day 2**
+**Day 2**:
 Learn D3.js
 Look up similar D3 project and understand the code
 
-**Day 3**
+**Day 3**:
 Build out D3 objects, finalize appearance of the graphic
 
-**Day 4**
+**Day 4**:
 Complete D3 presentational objects
 Integrate data and add size scaling according to data
 
-**Day 5**
+**Day 5**:
 Cleanup, refactor code, test
 
 BONUS:
